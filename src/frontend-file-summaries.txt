@@ -1,0 +1,14 @@
+{
+  "frontend/src/index.css": "Custom OKLCH color system with yellow-orange-black theme for both light and dark modes, featuring vibrant orange primary, warm yellow secondary, and deep orange accent colors.",
+  "frontend/src/App.tsx": "Main application component that handles authentication flow, profile setup modal display, and renders the news feed for authenticated users with proper loading states.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations including profile management, posts, comments, friend requests, and friend management with proper cache invalidation.",
+  "frontend/src/components/Header.tsx": "Sticky header with Circle Bee branding, navigation icons for profile/friends/notifications, and login/logout button with gradient yellow-orange-black background.",
+  "frontend/src/components/Footer.tsx": "Simple footer component with copyright notice and caffeine.ai attribution link.",
+  "frontend/src/components/ProfileSetupModal.tsx": "Modal dialog for first-time profile setup requiring name, optional bio and profile photo with image preview functionality, using undefined instead of null for optional photo field.",
+  "frontend/src/components/FriendRequestsDialog.tsx": "Dialog displaying incoming friend requests with accept functionality, showing sender profiles with avatars and bio information.",
+  "frontend/src/components/FriendsDialog.tsx": "Tabbed dialog for managing friends list and sending new friend requests via Principal ID with unfriend capability.",
+  "frontend/src/components/ProfileDialog.tsx": "Dialog for viewing and editing user profile including name, bio, profile photo, and displaying Principal ID, using undefined instead of null for optional photo field.",
+  "frontend/src/components/CreatePostCard.tsx": "Card component for creating new posts with text content and optional photo upload with preview and removal functionality.",
+  "frontend/src/components/PostCard.tsx": "Card displaying individual posts with author info, timestamp, content, photo, and expandable comments section with comment creation.",
+  "frontend/src/pages/NewsFeed.tsx": "Main news feed page showing posts from friends with create post card at top and gradient background using theme colors."
+}
